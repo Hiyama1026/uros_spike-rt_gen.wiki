@@ -88,7 +88,7 @@ SPIKEをDFUモードにして本ツールを実行しているLinux PCに接続�
 - mototr_sample：micro-ROSパッケージ
 - motor_sample_msg：メッセージ型定義パッケージ
 
-本来はこれらのパッケージを手動でビルド，書き込みを行う必要がある(参考：[SPECIFICATION.md](https://github.com/Hiyama1026/uros_spike-rt_gen/blob/master/SPECIFICATION.md))が今回は```-lu```オプションを使用しているため，これらは必要ない．
+本来はこれらのパッケージを手動でビルド，書き込みを行う必要がある(参考：[SPECIFICATION.md](https://github.com/Hiyama1026/uros_spike-rt_gen/blob/master/SPECIFICATION.md))が今回は```-lu```オプションを使用しているため，これらは必要ありません．
 
 ## 4. ROS 2アプリケーションの開発
 ここからは，ユーザアプリケーションであるROS 2プログラムの開発に移ります．
