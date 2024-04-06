@@ -74,7 +74,11 @@
       opening: True
 
 ## 3. 本ツールの実行
-- ToDo
+本ツールを実行して各種ファイルを生成します．今回はmicro-ROSファームウェアのビルドとmicro-ROSアプリプログラムのビルド・SPIKEへの書き込みを自動化するオプションを使用します．
+<br>
+SPIKEをDFUモードにして本ツールを実行しているLinux PCに接続し，下記コマンドを実行してツールを実行してください．
+- ```$ cd cd ~/asp_uros_ws/micro-ROS_ASP3/uros_spike-rt_gen```
+- ```$ 
 
 # Tips
 - モータに負荷（ロボットの重さなど）がかかる場合はPWM値指定で駆動した方が良い
