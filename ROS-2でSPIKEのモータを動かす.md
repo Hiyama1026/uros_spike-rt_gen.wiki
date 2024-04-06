@@ -74,7 +74,7 @@
       opening: True
 
 ## 3. 本ツールの実行
-本ツールを実行して各種ファイルを生成します．今回はmicro-ROSファームウェアのビルドとmicro-ROSアプリプログラムのビルド・SPIKEへの書き込みを自動化するオプションを使用します．自動化オプション使用時に実行されるコマンドは```python3 generate_uros.py -h```で確認してください．
+本ツールを実行して各種ファイルを生成します．今回はmicro-ROSファームウェアのビルドとmicro-ROSアプリプログラムのビルド・SPIKEへの書き込みを自動化するオプションを使用します．自動化オプション使用時に実行されるコマンドは```$ python3 generate_uros.py -h```で確認してください．
 <br>
 SPIKEをDFUモードにして本ツールを実行しているLinux PCに接続し，本ツールのトップで下記コマンドを実行してツールを実行してください．
 - ```$ python3 generate_uros.py -n motor_sample -lu```
