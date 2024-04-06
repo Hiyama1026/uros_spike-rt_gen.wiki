@@ -74,11 +74,26 @@
       opening: True
 
 ## 3. 本ツールの実行
-本ツールを実行して各種ファイルを生成します．今回はmicro-ROSファームウェアのビルドとmicro-ROSアプリプログラムのビルド・SPIKEへの書き込みを自動化するオプションを使用します．
+本ツールを実行して各種ファイルを生成します．今回はmicro-ROSファームウェアのビルドとmicro-ROSアプリプログラムのビルド・SPIKEへの書き込みを自動化するオプションを使用します．自動化オプション使用時に実行されるコマンドは```python3 generate_uros.py -h```で確認してください．
 <br>
-SPIKEをDFUモードにして本ツールを実行しているLinux PCに接続し，下記コマンドを実行してツールを実行してください．
-- ```$ cd cd ~/asp_uros_ws/micro-ROS_ASP3/uros_spike-rt_gen```
-- ```$ 
+SPIKEをDFUモードにして本ツールを実行しているLinux PCに接続し，本ツールのトップで下記コマンドを実行してツールを実行してください．
+- ```$ python3 generate_uros.py -n motor_sample -lu```
+<br>
+
+上記コマンドの```lu```オプションはビルド等の自動化オプションです．また，```-n```オプションは生成パッケージに任意の名前をつけるオプションであり，今回はmotor_sampleと名付けています．
+<br>
+
+コマンド実行後，```uros_spike-rt_gen/gen```にmotor_sampleというディレクトリが生成され，この中にmicro-ROSパッケージとカスタムメッセージ型のメッセージ定義パッケージが生成されています．micro-ROSパッケージは```-n```で指定した名前で生成され，メッセージ型定義パッケージは指定した名前に_msgを追加した名前で生成されます．
+
+- mototr_sample：micro-ROSパッケージ
+- motor_sample_msg：メッセージ型定義パッケージ
+
+本来はこれらのパッケージを手動でビルド，書き込みを行う必要がある(参考：[SPECIFICATION.md](https://github.com/Hiyama1026/uros_spike-rt_gen/blob/master/SPECIFICATION.md))が今回は```-lu```オプションを使用しているため，これらは必要ない．
+
+## 4. ROS 2アプリケーションの開発
+ここからは，ユーザアプリケーションであるROS 2プログラムの開発に移ります．
+<br>
+ToDo
 
 # Tips
 - モータに負荷（ロボットの重さなど）がかかる場合はPWM値指定で駆動した方が良い
