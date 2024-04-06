@@ -41,7 +41,7 @@
 - ```$ cd ~/asp_uros_ws/micro-ROS_ASP3/uros_spike-rt_gen    # 本ツールのトップへ移動```
 - ```$ python3 generate_uros.py -setup```
 <br>
-ポートに接続するデバイスを聞かれるため，PorAとD，及びEにmotorと入力してください．何も接続しないポートにはnoneを入力するか，何も入力せずにEnterを押してください．
+ポートに接続するデバイスを聞かれるため，PortAとD，及びEにmotorと入力してください．何も接続しないポートにはnoneを入力するか，何も入力せずにEnterを押してください．
 <br>
 すると，デバイスの接続ポートを反映した設定ファイル「uros_config.yml」が生成されます．このファイルに下記のように設定内容を追加してください．
 <br>
