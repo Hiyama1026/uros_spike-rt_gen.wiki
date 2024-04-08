@@ -264,7 +264,7 @@ if __name__ == "__main__":
 ```
 
 ### 4.2.4 制御記述の作成
-ここまでで，トピック，及びメッセージ型を扱う準備が整いました．残りは，micro-ROSからのエンコーダ値をサブスクライブし，それを元にモータへの指令値を計算し，それをパブリッシュしてモータを動かすような記述を行うのみです．この記述については，サンプルプログラムとして用意している[motor_run_node.py](https://github.com/Hiyama1026/uros_spike-rt_gen/blob/master/sample/motor_sample/motor_run_sample/motor_run_sample/motor_run_node.py)を参考にしてください．
+ここまでで，トピック，及びメッセージ型を扱う準備が整いました．残りは，micro-ROSからのエンコーダ値をサブスクライブし，それを元にモータへの指令値を計算し，それをパブリッシュしてモータを動かすような記述を行うのみです．この記述については，サンプルプログラムとして用意している[motor_run_node.py](https://github.com/Hiyama1026/uros_spike-rt_gen/blob/master/sample/motor_sample/motor_run_sample/motor_run_sample/motor_run_node.py)を参考にしてください (これまでのチュートリアルはこのプログラムに準拠しています)．
 <br>
 
 このサンプルの概要を以下に示します．
