@@ -108,7 +108,7 @@ SPIKEをDFUモードにして本ツールを実行しているLinux PCに接続�
 ### 4.2.1 メッセージ型のインポート
 まず，必要なメッセージ型のインポートを行います．モータを使用する上で必要となるトピックはSPECIFICATION.mdの「[ROS2→uROS（ユーザがパブリッシュ）のトピック](https://github.com/Hiyama1026/uros_spike-rt_gen/blob/master/SPECIFICATION.md#:~:text=ROS2%E2%86%92uROS%EF%BC%88%E3%83%A6%E3%83%BC%E3%82%B6%E3%81%8C%E3%83%91%E3%83%96%E3%83%AA%E3%83%83%E3%82%B7%E3%83%A5%EF%BC%89%E3%81%AE%E3%83%88%E3%83%94%E3%83%83%E3%82%AF)」のモータの欄に示す通りであり，これらのトピックで使用するメッセージ型のインポートを行います．
 <br>
-以下のように記述してください．
+アプリケーションファイルに以下のように記述してください．
 
 ```
 import rclpy        # ROS 2向けPythonパッケージ
