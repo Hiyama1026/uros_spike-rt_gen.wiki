@@ -124,7 +124,7 @@ MotorStopResetはROS 2アプリからSPIKE上のmicro-ROSプログラムに向�
     int8 motor_stop_hold
     ```
 
-反対にmicro-ROSからROS 2に向けてパブリッシュするトピックのメッセージ型をインポートします．本ツールでは，**Hubの本体ボタンの押下情報とHubのバッテリー情報以外のデータは全てspike_statusという名前のトピックに格納されます**（参考：SPECIFICATION.mdの「[uROS→ROS2(ユーザがサブスクライブ)のトピック](https://github.com/Hiyama1026/uros_spike-rt_gen/blob/master/SPECIFICATION.md#:~:text=uROS%E2%86%92ROS2(%E3%83%A6%E3%83%BC%E3%82%B6%E3%81%8C%E3%82%B5%E3%83%96%E3%82%B9%E3%82%AF%E3%83%A9%E3%82%A4%E3%83%96)%E3%81%AE%E3%83%88%E3%83%94%E3%83%83%E3%82%AF」」)）．今回はボタンもバッテリー情報も使用しないため，spike_statusで使用するメッセージ型のみインポートします．前述のインポートの記述の下に下記を追加してください．
+反対にmicro-ROSからROS 2に向けてパブリッシュするトピックのメッセージ型をインポートします．本ツールでは，**Hubの本体ボタンの押下情報とHubのバッテリー情報以外のデータは全てspike_statusという名前のトピックに格納されます**（参考：SPECIFICATION.mdの「[uROS→ROS2(ユーザがサブスクライブ)のトピック](https://github.com/Hiyama1026/uros_spike-rt_gen/blob/master/SPECIFICATION.md#urosros2%E3%83%A6%E3%83%BC%E3%82%B6%E3%81%8C%E3%82%B5%E3%83%96%E3%82%B9%E3%82%AF%E3%83%A9%E3%82%A4%E3%83%96%E3%81%AE%E3%83%88%E3%83%94%E3%83%83%E3%82%AF:~:text=uROS%E2%86%92ROS2(%E3%83%A6%E3%83%BC%E3%82%B6%E3%81%8C%E3%82%B5%E3%83%96%E3%82%B9%E3%82%AF%E3%83%A9%E3%82%A4%E3%83%96)%E3%81%AE%E3%83%88%E3%83%94%E3%83%83%E3%82%AF)」）．今回はボタンもバッテリー情報も使用しないため，spike_statusで使用するメッセージ型のみインポートします．前述のインポートの記述の下に下記を追加してください．
 
 ```
 <省略>
