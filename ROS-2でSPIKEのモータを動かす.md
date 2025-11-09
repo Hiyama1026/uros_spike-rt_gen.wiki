@@ -92,14 +92,16 @@ SPIKEをDFUモードにして本ツールを実行しているLinux PCに接続�
 本来はこれらのパッケージを手動でビルド，書き込みを行う必要がある(参考：[SPECIFICATION.md](https://github.com/Hiyama1026/uros_spike-rt_gen/blob/master/SPECIFICATION.md))が今回は```-lu```オプションを使用しているため，これらは必要ありません．
 
 ## 4 ROS 2アプリケーションの開発
-ここからは，ユーザアプリケーションであるROS 2プログラムの開発に移ります．チュートリアルではサンプルとして用意している[motor_run_sumple](https://github.com/Hiyama1026/uros_spike-rt_gen/tree/master/sample/motor_sample/motor_run_sample)を作成します．
+ここからは，ユーザアプリケーションであるROS 2プログラムの開発に移ります．これまでに作成したmicro-ROSプログラムの通信相手となるプログラムです．
+<br>
+このチュートリアルではサンプルとして用意している[motor_run_sumple](https://github.com/Hiyama1026/uros_spike-rt_gen/tree/master/sample/motor_sample/motor_run_sample)を作成します．
 <br>
 
 ### 4.1 パッケージの準備
 まず，先ほど生成したメッセージ型定義パッケージ(```motor_sample_msg```)を環境構築で作成したROS 2のワークスペースにコピーします．```motor_sample_msg```を```~/asp_uros_ws/ros2_ws/src```にコピーしてください．
 <br>
 <br>
-続いて，アプリケーション用のROS 2のパッケージを作成します．ROS 2ワークスペースの```src```ディレクトリでROS 2のPythonパッケージを作成してください．作成は通常のROS 2パッケージの作成方法により作成してください．サンプルプログラム「[motor_run_sample](https://github.com/Hiyama1026/uros_spike-rt_gen/tree/master/sample/motor_sample/motor_run_sample)」に仕様を揃える為，ノード名等は下記の通り作成することを推奨します．
+続いて，アプリケーション用のROS 2のパッケージを作成します．ROS 2ワークスペースの```src```ディレクトリでROS 2のPythonパッケージを作成してください．作成は通常のROS 2パッケージの作成方法により作成してください．サンプルプログラム「[motor_run_ple](https://github.com/Hiyama1026/uros_spike-rt_gen/tree/master/sample/motor_sample/motor_run_sample)」に仕様を揃える為，ノード名等は下記の通り作成することを推奨します．
 - パッケージ名：motor_run_sample
 - ノード名：motor_run_node
 - アプリケーションファイル名：motor_run_node.py
